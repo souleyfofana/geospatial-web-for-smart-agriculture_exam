@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Cartes Statiques </title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #f9f4ec;
+      color: #4e342e;
+      margin: 0;
+    }
+    header {
+      background-color: #6d4c41;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      font-size: 1.8rem;
+      font-weight: bold;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 30px;
+      padding: 40px;
+    }
+    .card {
+      background-color: #efebe9;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      overflow: hidden;
+      transition: transform 0.2s ease;
+    }
+    .card:hover {
+      transform: scale(1.02);
+    }
+    .card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .caption {
+      padding: 10px;
+      text-align: center;
+      background-color: #d7ccc8;
+      font-weight: bold;
+      color: #4e342e;
+    }
+    .retour {
+      text-align: center;
+      margin: 20px;
+    }
+    .retour button {
+      background-color: #6d4c41;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .retour button:hover {
+      background-color: #4e342e;
+    }
+  </style>
+</head>
+<body>
+
+  <header> Cartes Statiques </header>
+
+  <div class="container">
+    <div class="card">
+      <img src="{{ url_for('static', filename='carte/aptitude_agricole.jpg') }}" alt="Carte de la Pluviométrie">
+      <div class="caption">Carte Aptitude agricole dans les regions du Sénégal</div>
+    </div>
+
+    <div class="card">
+      <img src="{{ url_for('static', filename='carte/photo_2025-11-11_23-09-38.jpg') }}" alt="Carte de la Température">
+      <div class="caption">Carte de la santé végétative</div>
+    </div>
+
+    <div class="card">
+      <img src="{{ url_for('static', filename='carte/Carte_ndvi_zone_sud_senegal.jpg') }}" alt="Carte de l’Humidité">
+      <div class="caption">Carte NDVI dans les regions du sud du Sénégal</div>
+    </div>
+  </div>
+
+  <div class="retour">
+    <button onclick="window.location.href='{{ url_for('accueil') }}'">⬅ Retour à l’accueil</button>
+  </div>
+
+</body>
+</html>

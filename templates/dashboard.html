@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard Agricole Intelligent</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #f9f4ec;
+      color: #4e342e;
+      margin: 0;
+    }
+    header {
+      background-color: #6d4c41;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      font-size: 1.5rem;
+    }
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+    }
+    .kpi {
+      display: flex;
+      justify-content: space-around;
+      background-color: #d7ccc8;
+      border-radius: 10px;
+      padding: 15px;
+      margin-bottom: 30px;
+    }
+    .kpi div {
+      text-align: center;
+      font-size: 1.2rem;
+      color: #3e2723;
+    }
+    .graphs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 25px;
+    }
+    .graph {
+      background-color: #efebe9;
+      border-radius: 12px;
+      padding: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    footer {
+      text-align: center;
+      margin-top: 40px;
+    }
+    button {
+      background-color: #6d4c41;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #4e342e;
+    }
+  </style>
+</head>
+<body>
+
+  <header>Dashboard </header>
+
+  <div class="container">
+    <section class="kpi">
+      <div><strong>Température Moyenne :</strong> <span id="temp-avg">–</span> °C</div>
+      <div><strong> Humidité Moyenne :</strong> <span id="hum-avg">–</span> %</div>
+      <div><strong> Pluviométrie Moyenne :</strong> <span id="pluv-avg">–</span> mm/jour</div>
+    </section>
+
+    <section class="graphs">
+      <div id="graph-temp" class="graph"></div>
+      <div id="graph-pluvio" class="graph"></div>
+      <div id="graph-hum" class="graph" style="grid-column: span 2;"></div>
+    </section>
+
+    <footer>
+      <button onclick="window.location.href='{{ url_for('accueil') }}'">⬅ Retour à l'accueil</button>
+    </footer>
+  </div>
+
+
+  <script src="{{ url_for('static', filename='js/temp.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/pluviometrie.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/humidite.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/kpi.js') }}"></script>
+
+</body>
+</html>

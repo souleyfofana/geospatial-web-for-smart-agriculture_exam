@@ -1,0 +1,9 @@
+body { font-family: Arial, sans-serif; margin:0; background:#F5EFE6; color:#5C2E2E; }
+header { background:#5C2E2E; color:white; padding:15px; text-align:center; }
+nav { margin-top:10px; text-align:center; }
+nav a { color:white; text-decoration:none; margin:0 12px; font-weight:bold; }
+nav a:hover { text-decoration:underline; }
+.container { width:90%; max-width:1200px; margin:20px auto; }
+.graph-card { background:white; border-radius:12px; padding:15px; margin-bottom:20px; box-shadow:0 4px 10px rgba(0,0,0,0.15);}
+h2,h3 { color:#5C2E2E; }
+footer { background:#5C2E2E; color:white; padding:10px; text-align:center; margin-top:30px;}

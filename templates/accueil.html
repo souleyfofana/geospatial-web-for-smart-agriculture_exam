@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Examen Programmation appliquée</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <header>
+    <h1> Integration of Geospatial Data and IoT Technologies for Smart Agriculture in Developing Regions</h1>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2> Thème</h2>
+      <p>
+        <strong>Intégration des données géospatiales et des technologies IoT pour une agriculture intelligente dans les régions en développement.</strong><br><br>
+        Ce projet vise à exploiter la puissance combinée des <strong>données géospatiales</strong> et des <strong>capteurs IoT</strong>
+        afin de transformer la manière dont les cultures sont surveillées, analysées et gérées dans les contextes agricoles émergents.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2> Objectif</h2>
+      <p>
+        Développer un système complet alliant données géospatiales et capteurs IoT pour
+        <strong>améliorer la surveillance et la gestion des cultures</strong>
+        dans les régions en développement.  
+        L’objectif est d’optimiser la prise de décision, réduire les pertes agricoles
+        et renforcer la résilience face aux changements climatiques.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2> Contenu du Projet</h2>
+      <ul>
+        <li> <strong>Cartographie des parcelles</strong> et suivi des cultures.</li>
+        <li> <strong>Collecte de données environnementales</strong> : humidité, température, pluviométrie.</li>
+        <li> <strong>Alertes intelligentes</strong> pour stress hydrique ou détection de maladies.</li>
+        <li> <strong>Tableau de bord décisionnel</strong> pour l’analyse et la visualisation en temps réel.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Équipe du Projet</h2>
+      <p>
+         <strong>Souleymane FOFANA, Awa Camara DIALLO, Abdourahmane SARR et Tapa DIAW</strong>, etudiants en cycle ingénieur géomatique UAM
+      </p>
+    </section>
+
+    <div class="center">
+      <a href="{{ url_for('dashboard') }}" class="btn"> Accéder au Dashboard</a>&emsp;
+      <a href="{{ url_for('donnees') }}" class="btn"> Voir les Données</a>&emsp;
+      <a href="{{url_for('carte')}}" class="btn">Voir La carte interactive</a>&emsp;
+      <a href="{{url_for('statique')}}" class="btn">acceder aux cartes</a>&emsp;
+
+
+
+    </div>
+  </main>
+
+  <footer>
+    <p>© Fsouleymane382@gmail.com.</p>
+  </footer>
+</body>
+</html>
